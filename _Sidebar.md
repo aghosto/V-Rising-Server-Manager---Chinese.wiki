@@ -5,5 +5,7 @@
    - [加载预设配置](https://github.com/aghosto/V-Rising-Server-Manager---Chinese/wiki/%E5%AE%89%E8%A3%85%26%E5%88%9D%E5%A7%8B%E5%8C%96#%E5%8A%A0%E8%BD%BD%E9%A2%84%E8%AE%BE%E9%85%8D%E7%BD%AE)
    - [可能遇到的问题](https://github.com/aghosto/V-Rising-Server-Manager---Chinese/wiki/%E5%AE%89%E8%A3%85%26%E5%88%9D%E5%A7%8B%E5%8C%96#%E5%9C%A8%E6%AD%A4%E9%98%B6%E6%AE%B5%E5%8F%AF%E8%83%BD%E4%BC%9A%E5%87%BA%E7%8E%B0%E4%B8%A4%E4%B8%AA%E9%97%AE%E9%A2%98)
  - [[修改服务器&游戏配置]]
+   - [服务器连接配置](https://github.com/aghosto/V-Rising-Server-Manager---Chinese/wiki/%E4%BF%AE%E6%94%B9%E6%9C%8D%E5%8A%A1%E5%99%A8%26%E6%B8%B8%E6%88%8F%E9%85%8D%E7%BD%AE#%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%9E%E6%8E%A5%E9%85%8D%E7%BD%AE)
+   - [游戏属性配置](https://github.com/aghosto/V-Rising-Server-Manager---Chinese/wiki/%E4%BF%AE%E6%94%B9%E6%9C%8D%E5%8A%A1%E5%99%A8%26%E6%B8%B8%E6%88%8F%E9%85%8D%E7%BD%AE#%E6%B8%B8%E6%88%8F%E5%B1%9E%E6%80%A7%E9%85%8D%E7%BD%AE)
  - [[启动服务器&连接服务器]]
  - [[设置远程控制]]
