@@ -1,7 +1,7 @@
 # 配置教程
 - [[首页]]
  - [[安装&初始化]]
-   - [下载](# 下载)
+   - [下载](#下载)
    - [加载预设配置](https://github.com/aghosto/V-Rising-Server-Manager---Chinese/wiki/%E5%AE%89%E8%A3%85%26%E5%88%9D%E5%A7%8B%E5%8C%96#%E5%8A%A0%E8%BD%BD%E9%A2%84%E8%AE%BE%E9%85%8D%E7%BD%AE)
    - [可能遇到的问题](https://github.com/aghosto/V-Rising-Server-Manager---Chinese/wiki/%E5%AE%89%E8%A3%85%26%E5%88%9D%E5%A7%8B%E5%8C%96#%E5%9C%A8%E6%AD%A4%E9%98%B6%E6%AE%B5%E5%8F%AF%E8%83%BD%E4%BC%9A%E5%87%BA%E7%8E%B0%E4%B8%A4%E4%B8%AA%E9%97%AE%E9%A2%98)
  - [[修改服务器&游戏配置]]
